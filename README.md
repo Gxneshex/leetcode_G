@@ -71,6 +71,7 @@ A comprehensive tracking profile of my problem-solving journey on LeetCode.
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Gxneshex/leetcode_G/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/Gxneshex/leetcode_G/tree/master/0014-longest-common-prefix) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Gxneshex/leetcode_G/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Gxneshex/leetcode_G/tree/master/0136-single-number) |
@@ -147,4 +148,8 @@ A comprehensive tracking profile of my problem-solving journey on LeetCode.
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Gxneshex/leetcode_G/tree/master/0287-find-the-duplicate-number) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Gxneshex/leetcode_G/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
