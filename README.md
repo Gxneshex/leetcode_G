@@ -129,6 +129,7 @@ A comprehensive tracking profile of my problem-solving journey on LeetCode.
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Gxneshex/leetcode_G/tree/master/0014-longest-common-prefix) |
 | [0344-reverse-string](https://github.com/Gxneshex/leetcode_G/tree/master/0344-reverse-string) |
+| [0709-to-lower-case](https://github.com/Gxneshex/leetcode_G/tree/master/0709-to-lower-case) |
 ## Trie
 |  |
 | ------- |
