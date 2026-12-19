@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="110" viewBox="0 0 620 110">
+  <rect width="620" height="110" rx="14" fill="#0d1117"/>
+  <text x="30" y="30" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">🐍 LeetCode Progress: 52 / 100</text>
+
+  <!-- track -->
+  <line x1="30" y1="70" x2="590" y2="70" stroke="#21262d" stroke-width="16" stroke-linecap="round"/>
+
+  <!-- snake body (grows to 52%) -->
+  <line x1="30" y1="70" x2="30" y2="70" stroke="#39d353" stroke-width="12" stroke-linecap="round" stroke-dasharray="14 5">
+    <animate attributeName="x2" from="30" to="321" dur="3s" fill="freeze"/>
+    <animate attributeName="stroke-dashoffset" from="0" to="-38" dur="0.8s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- snake head -->
+  <g>
+    <circle cx="30" cy="70" r="10" fill="#2ea043">
+      <animate attributeName="cx" from="30" to="321" dur="3s" fill="freeze"/>
+    </circle>
+    <circle cx="33" cy="67" r="2.2" fill="#fff">
+      <animate attributeName="cx" from="33" to="324" dur="3s" fill="freeze"/>
+    </circle>
+    <!-- tongue -->
+    <path d="M0 0 l8 0 m-3 0 l3 -3 m-3 3 l3 3" stroke="#ff375f" stroke-width="1.6" fill="none" transform="translate(40,70)">
+      <animateTransform attributeName="transform" type="translate" from="40 70" to="331 70" dur="3s" fill="freeze"/>
+    </path>
+  </g>
+
+  <text x="590" y="30" text-anchor="end" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="13">52%</text>
+</svg>
