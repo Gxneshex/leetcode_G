@@ -77,6 +77,7 @@ A comprehensive tracking profile of my problem-solving journey on LeetCode.
 | [0136-single-number](https://github.com/Gxneshex/leetcode_G/tree/master/0136-single-number) |
 | [0287-find-the-duplicate-number](https://github.com/Gxneshex/leetcode_G/tree/master/0287-find-the-duplicate-number) |
 | [1140-stone-game-ii](https://github.com/Gxneshex/leetcode_G/tree/master/1140-stone-game-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Gxneshex/leetcode_G/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -130,6 +131,7 @@ A comprehensive tracking profile of my problem-solving journey on LeetCode.
 | [0014-longest-common-prefix](https://github.com/Gxneshex/leetcode_G/tree/master/0014-longest-common-prefix) |
 | [0344-reverse-string](https://github.com/Gxneshex/leetcode_G/tree/master/0344-reverse-string) |
 | [0709-to-lower-case](https://github.com/Gxneshex/leetcode_G/tree/master/0709-to-lower-case) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Gxneshex/leetcode_G/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Trie
 |  |
 | ------- |
@@ -139,6 +141,7 @@ A comprehensive tracking profile of my problem-solving journey on LeetCode.
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Gxneshex/leetcode_G/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Gxneshex/leetcode_G/tree/master/0344-reverse-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Gxneshex/leetcode_G/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Binary Search
 |  |
 | ------- |
