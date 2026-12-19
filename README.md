@@ -130,8 +130,11 @@
 | 🐢🐇 **Floyd's Cycle Finding** | 1 | [0287](https://github.com/Gxneshex/leetcode_G/tree/master/0287-find-the-duplicate-number) |
 
 ---
-
 <div align="center">
+
+![Snake Progress](./snake-progress.svg)
+
+</div>
 
 ⭐ *Consistency beats intensity. Keep solving.* ⭐
 
